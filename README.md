@@ -18,3 +18,23 @@ El enunciado completo del trabajo práctico se encuentra en:
 
 ---
 
+## 🛠️ Setup inicial
+
+1. Crear el proyecto desde: https://start.spring.io
+
+Configuración:
+
+- Project: Gradle
+- Language: Java
+- Spring Boot: última versión estable
+- Group: com.TicketApp
+- Artifact: orders-service
+
+2. Descargar el proyecto generado
+
+3. Copiar el contenido dentro de este repositorio
+
+4. Realizar el primer commit
+
+
+👉 “El proyecto debe respetar la estructura de paquetes indicada en el enunciado”
